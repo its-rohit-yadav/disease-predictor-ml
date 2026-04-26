@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Predictor</title>
+</head>
+<body>
+
+<h2>Disease Prediction System</h2>
+
+<form action="/predict" method="post">
+
+    <h3>Select Symptoms:</h3>
+
+    {% for symptom in symptoms %}
+        <input type="checkbox" name="{{ symptom }}"> {{ symptom }}<br>
+    {% endfor %}
+
+    <br>
+    <button type="submit">Predict</button>
+
+</form>
+
+{% if prediction %}
+    <h2>Predicted Disease: {{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
