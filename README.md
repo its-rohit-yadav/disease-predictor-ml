@@ -4,6 +4,7 @@
 This is a machine learning project that predicts diseases based on symptoms.
 
 ## Features
+- Decision Tree Model
 - Random Forest model
 - Flask web app
 - Symptom-based prediction
